@@ -1,0 +1,36 @@
+body {
+    min-height: 100vh;
+    color: #333;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card {
+    border-radius: 15px;
+    background-color: white;
+}
+
+h1 {
+    color: #4b0082;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #6a11cb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #4b0082;
+}
+
+.btn-secondary:hover {
+    background-color: #333;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
